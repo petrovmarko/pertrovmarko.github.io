@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" fill="none">
+<defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#555"/></pattern><pattern id="models" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M6 6h28v28H6z" stroke="#777"/><path d="M14 14h12v12H14z" fill="url(#dots)"/></pattern></defs>
+<path fill="#111" d="M0 0h840v300H0z"/>
+<path d="M125 60h190v180H125z" fill="#191919" stroke="#999" stroke-width="2"/>
+<path d="M148 91h112m-112 22h143m-143 22h128m-128 22h139m-139 22h99m-99 22h121" stroke="#ccc" stroke-width="4" stroke-dasharray="21 5 13 5"/>
+<path d="M315 150h85v-48h98m-98 48h98m-98 0v48h98" stroke="#666" stroke-width="2"/>
+<path d="M498 78h288v144H498z" fill="url(#models)"/>
+<path d="M400 150h146v20h48" stroke="#eee" stroke-width="3"/>
+<path d="M582 150h28v28h-28z" fill="#eee"/><path d="M590 158h12v12h-12z" fill="#111"/>
+</svg>
